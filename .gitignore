@@ -1,0 +1,10 @@
+target/ 
+out/ 
+.idea/ 
+*.class 
+*.jar 
+imagens/ 
+Relatorio.html 
+Documentacao_Entrega.txt 
+configurar_git.bat 
+refazer_historico.bat 
